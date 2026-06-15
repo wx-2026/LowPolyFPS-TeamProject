@@ -1,0 +1,26 @@
+# Unreal Engine - Cache & Build
+DerivedDataCache/
+Intermediate/
+Saved/
+Binaries/
+Build/
+*.sln
+*.xcodeproj
+*.xcworkspace
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.opendb
+*.VC.db
+*.vscode/
+
+# Content backup files
+*.COPY
+Content/**/*.COPY
+
+# Large media files (optional - uncomment if needed)
+# *.wav
+# *.mp3
+# *.mp4
